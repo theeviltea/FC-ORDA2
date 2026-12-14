@@ -445,7 +445,6 @@ function Partners() {
         </Text>
       </View>
       <Card style={{ borderRadius: 24, overflow: 'hidden', paddingTop: 16, paddingBottom: 4, paddingHorizontal: 16 }}>
-        <Star w={64} style={{ right: -20, top: -20 }} />
         <Text size={12} weight={700} color="text2" style={label}>
           Спонсоры
         </Text>
