@@ -69,12 +69,14 @@ export const news = [
  * Партнёры клуба сезона 2026/27. Логотипы в едином стиле — тёмно-синий монохром.
  * Integra — генеральный партнёр (широкая карточка), остальные — сеткой в две колонки.
  */
+/** Top tier first (shown as large cards), then the rest of the partners. SCAT logo is a placeholder. */
 export const sponsors = [
-  { name: 'Integra Construction', role: 'Генеральный партнёр', logo: img.partnerIntegra, h: 48, ratio: 3.316 },
+  { name: 'Integra Construction', role: 'Генеральный спонсор', logo: img.partnerIntegra, h: 46, ratio: 3.316 },
+  { name: 'SCAT Airlines', role: 'Официальный авиаперевозчик', logo: img.partnerScat, h: 30, ratio: 4.866 },
+  { name: 'Olimpbet', role: 'Титульный спонсор', logo: img.partnerOlimpbet, h: 36, ratio: 4.821 },
   { name: 'ERG', role: 'Партнёр', logo: img.partnerErg, h: 45, ratio: 1.292 },
   { name: 'Евразия — страхование жизни', role: 'Партнёр', logo: img.partnerEurasia, h: 27, ratio: 3.566 },
   { name: 'ALLOFF', role: 'Партнёр', logo: img.partnerAlloff, h: 26, ratio: 4.737 },
-  { name: 'Olimpbet', role: 'Партнёр', logo: img.partnerOlimpbet, h: 26, ratio: 4.821 },
   { name: 'Bank RBK', role: 'Партнёр', logo: img.partnerRbk, h: 37, ratio: 1.851 },
   { name: 'Qamalladin', role: 'Партнёр', logo: img.partnerQamalladin, h: 34, ratio: 2.188 },
   { name: 'Федерация мототуризма и спорта', role: 'Партнёр', logo: img.partnerFmt, h: 49, ratio: 1.062 },
@@ -82,3 +84,4 @@ export const sponsors = [
   { name: 'City Hotel', role: 'Партнёр', logo: img.partnerCityhotel, h: 32, ratio: 2.562 },
   { name: 'Esen', role: 'Партнёр', logo: img.partnerEsen, h: 26, ratio: 4.045 },
 ];
+export const TOP_SPONSORS = 3;

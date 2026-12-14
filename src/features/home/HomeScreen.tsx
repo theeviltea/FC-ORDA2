@@ -22,7 +22,7 @@ import {
   TicketQRSheet,
 } from '@/components';
 import { img } from '@/data/images';
-import { news, nextMatch, nextTicket, playerOfMatch, products, sponsors, squad, stories, table, videos } from '@/data/home';
+import { news, nextMatch, nextTicket, playerOfMatch, products, sponsors, TOP_SPONSORS, squad, stories, table, videos } from '@/data/home';
 import { soon } from '@/data/nav';
 import { useCountdown } from '@/hooks/useCountdown';
 import { colors, gradients, radius, shadows } from '@/theme';
@@ -431,7 +431,8 @@ function News() {
 }
 
 function Partners() {
-  const [lead, ...rest] = sponsors;
+  const top = sponsors.slice(0, TOP_SPONSORS);
+  const rest = sponsors.slice(TOP_SPONSORS);
   return (
     <View accessibilityLabel="Партнёры клуба" style={{ gap: 12, paddingHorizontal: 20 }}>
       <View style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
@@ -442,22 +443,24 @@ function Partners() {
           Сезон 2026/27
         </Text>
       </View>
-      <Card style={{ height: 120, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
-        <Star w={64} style={{ right: -20, top: -20 }} />
-        <Image source={lead.logo} accessibilityLabel={`${lead.name}, ${lead.role}`} style={{ width: Math.min(lead.h * lead.ratio, 220), height: lead.h }} contentFit="contain" />
-        <Text size={12} weight={700} color="blue600" style={{ letterSpacing: 0.7, textTransform: 'uppercase' }}>
-          {lead.role}
-        </Text>
-      </Card>
+      {top.map((p) => (
+        <Card key={p.name} style={{ height: 112, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
+          <Star w={56} style={{ right: -18, top: -18 }} />
+          <View style={{ height: 48, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
+            <Image source={p.logo} accessibilityLabel={`${p.name}, ${p.role}`} style={{ width: Math.min(p.h * p.ratio, 210), height: p.h }} contentFit="contain" />
+          </View>
+          <Text size={12} weight={700} color="blue600" style={{ letterSpacing: 0.7, textTransform: 'uppercase' }}>
+            {p.role}
+          </Text>
+        </Card>
+      ))}
+      <Text size={17} weight={700} style={{ marginTop: 8 }}>
+        Партнёры
+      </Text>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {rest.map((p) => (
-          <Card key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 100, paddingTop: 12, paddingBottom: 10, paddingHorizontal: 14, alignItems: 'center', justifyContent: 'center', gap: 8 }}>
-            <View style={{ height: 52, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
-              <Image source={p.logo} accessibilityLabel={p.name} style={{ width: Math.min(p.h * p.ratio, 140), height: p.h }} contentFit="contain" />
-            </View>
-            <Text size={12} color="text3">
-              {p.role}
-            </Text>
+          <Card key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 88, paddingVertical: 12, paddingHorizontal: 14, alignItems: 'center', justifyContent: 'center' }}>
+            <Image source={p.logo} accessibilityLabel={p.name} style={{ width: Math.min(p.h * p.ratio, 140), height: p.h }} contentFit="contain" />
           </Card>
         ))}
       </View>

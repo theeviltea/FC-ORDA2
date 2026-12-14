@@ -24,6 +24,7 @@ export const img = {
   newsTrio: require('../../assets/images/news-trio.webp'),
   newsShout: require('../../assets/images/news-shout.webp'),
   partnerIntegra: require('../../assets/images/partner-integra.png'),
+  partnerScat: require('../../assets/images/partner-scat.png'),
   partnerErg: require('../../assets/images/partner-erg.png'),
   partnerEurasia: require('../../assets/images/partner-eurasia.png'),
   partnerAlloff: require('../../assets/images/partner-alloff.png'),
