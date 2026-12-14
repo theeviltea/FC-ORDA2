@@ -65,10 +65,20 @@ export const news = [
   { id: 'striker', title: 'Новый нападающий подписал контракт с клубом', meta: '31 июля · Клуб', img: img.newsShout },
 ];
 
-/** Club partners. Integra goes first (wide tile); new partners are appended to the grid. */
+/**
+ * Партнёры клуба сезона 2026/27. Логотипы в едином стиле — тёмно-синий монохром.
+ * Integra — генеральный партнёр (широкая карточка), остальные — сеткой в две колонки.
+ */
 export const sponsors = [
-  { name: 'Integra Construction', logo: img.sponsorIntegra, h: 40, ratio: 3.316 },
-  { name: 'ERG', logo: img.sponsorErg, h: 56, ratio: 1.305 },
-  { name: 'Евразия — страхование жизни', logo: img.sponsorEurasia, h: 40, ratio: 3.566 },
-  { name: 'ALLOFF', logo: img.sponsorAlloff, h: 28, ratio: 4.737 },
+  { name: 'Integra Construction', role: 'Генеральный партнёр', logo: img.partnerIntegra, h: 48, ratio: 3.316 },
+  { name: 'ERG', role: 'Партнёр', logo: img.partnerErg, h: 45, ratio: 1.292 },
+  { name: 'Евразия — страхование жизни', role: 'Партнёр', logo: img.partnerEurasia, h: 27, ratio: 3.566 },
+  { name: 'ALLOFF', role: 'Партнёр', logo: img.partnerAlloff, h: 26, ratio: 4.737 },
+  { name: 'Olimpbet', role: 'Партнёр', logo: img.partnerOlimpbet, h: 26, ratio: 4.821 },
+  { name: 'Bank RBK', role: 'Партнёр', logo: img.partnerRbk, h: 37, ratio: 1.851 },
+  { name: 'Qamalladin', role: 'Партнёр', logo: img.partnerQamalladin, h: 34, ratio: 2.188 },
+  { name: 'Федерация мототуризма и спорта', role: 'Партнёр', logo: img.partnerFmt, h: 49, ratio: 1.062 },
+  { name: 'World Class Shymkent', role: 'Партнёр', logo: img.partnerWorldclass, h: 32, ratio: 2.483 },
+  { name: 'City Hotel', role: 'Партнёр', logo: img.partnerCityhotel, h: 32, ratio: 2.562 },
+  { name: 'Esen', role: 'Партнёр', logo: img.partnerEsen, h: 26, ratio: 4.045 },
 ];

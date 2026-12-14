@@ -434,17 +434,30 @@ function Partners() {
   const [lead, ...rest] = sponsors;
   return (
     <View accessibilityLabel="Партнёры клуба" style={{ gap: 12, paddingHorizontal: 20 }}>
-      <Text display size={24} lineHeight={28}>
-        Партнёры клуба
-      </Text>
-      <Card style={{ height: 104, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
+      <View style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
+        <Text display size={24} lineHeight={28}>
+          Партнёры клуба
+        </Text>
+        <Text size={13} color="text3">
+          Сезон 2026/27
+        </Text>
+      </View>
+      <Card style={{ height: 120, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
         <Star w={64} style={{ right: -20, top: -20 }} />
-        <Image source={lead.logo} accessibilityLabel={lead.name} style={{ width: Math.min(lead.h * lead.ratio, 210), height: lead.h + 12 }} contentFit="contain" />
+        <Image source={lead.logo} accessibilityLabel={`${lead.name}, ${lead.role}`} style={{ width: Math.min(lead.h * lead.ratio, 220), height: lead.h }} contentFit="contain" />
+        <Text size={12} weight={700} color="blue600" style={{ letterSpacing: 0.7, textTransform: 'uppercase' }}>
+          {lead.role}
+        </Text>
       </Card>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
         {rest.map((p) => (
-          <Card key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 88, paddingVertical: 14, paddingHorizontal: 16, alignItems: 'center', justifyContent: 'center' }}>
-            <Image source={p.logo} accessibilityLabel={p.name} style={{ width: '100%', height: p.h }} contentFit="contain" />
+          <Card key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 100, paddingTop: 12, paddingBottom: 10, paddingHorizontal: 14, alignItems: 'center', justifyContent: 'center', gap: 8 }}>
+            <View style={{ height: 52, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
+              <Image source={p.logo} accessibilityLabel={p.name} style={{ width: Math.min(p.h * p.ratio, 140), height: p.h }} contentFit="contain" />
+            </View>
+            <Text size={12} color="text3">
+              {p.role}
+            </Text>
           </Card>
         ))}
       </View>
