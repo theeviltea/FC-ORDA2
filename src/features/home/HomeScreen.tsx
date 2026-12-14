@@ -433,6 +433,7 @@ function News() {
 function Partners() {
   const top = sponsors.slice(0, TOP_SPONSORS);
   const rest = sponsors.slice(TOP_SPONSORS);
+  const label = { letterSpacing: 0.7, textTransform: 'uppercase' } as const;
   return (
     <View accessibilityLabel="Партнёры клуба" style={{ gap: 12, paddingHorizontal: 20 }}>
       <View style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
@@ -443,27 +444,34 @@ function Partners() {
           Сезон 2026/27
         </Text>
       </View>
-      {top.map((p) => (
-        <Card key={p.name} style={{ height: 112, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', gap: 12 }}>
-          <Star w={56} style={{ right: -18, top: -18 }} />
-          <View style={{ height: 48, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
-            <Image source={p.logo} accessibilityLabel={`${p.name}, ${p.role}`} style={{ width: Math.min(p.h * p.ratio, 210), height: p.h }} contentFit="contain" />
+      <Card style={{ borderRadius: 24, overflow: 'hidden', paddingTop: 16, paddingBottom: 4, paddingHorizontal: 16 }}>
+        <Star w={64} style={{ right: -20, top: -20 }} />
+        <Text size={12} weight={700} color="text2" style={label}>
+          Спонсоры
+        </Text>
+        {top.map((p, i) => (
+          <View key={p.name} accessibilityLabel={`${p.name}, ${p.role}`} style={{ height: 104, alignItems: 'center', justifyContent: 'center', gap: 10, borderTopWidth: i ? 1 : 0, borderColor: colors.line }}>
+            <View style={{ height: 48, width: '100%', alignItems: 'center', justifyContent: 'center' }}>
+              <Image source={p.logo} style={{ width: Math.min(p.h * p.ratio, 210), height: p.h }} contentFit="contain" />
+            </View>
+            <Text size={13} color="text3">
+              {p.role}
+            </Text>
           </View>
-          <Text size={12} weight={700} color="blue600" style={{ letterSpacing: 0.7, textTransform: 'uppercase' }}>
-            {p.role}
-          </Text>
-        </Card>
-      ))}
-      <Text size={17} weight={700} style={{ marginTop: 8 }}>
-        Партнёры
-      </Text>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
-        {rest.map((p) => (
-          <Card key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 88, paddingVertical: 12, paddingHorizontal: 14, alignItems: 'center', justifyContent: 'center' }}>
-            <Image source={p.logo} accessibilityLabel={p.name} style={{ width: Math.min(p.h * p.ratio, 140), height: p.h }} contentFit="contain" />
-          </Card>
         ))}
-      </View>
+      </Card>
+      <Card style={{ borderRadius: 24, paddingTop: 16, paddingBottom: 8, paddingHorizontal: 16, gap: 4 }}>
+        <Text size={12} weight={700} color="text2" style={label}>
+          Партнёры
+        </Text>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 12 }}>
+          {rest.map((p) => (
+            <View key={p.name} style={{ flexBasis: '45%', flexGrow: 1, height: 80, alignItems: 'center', justifyContent: 'center' }}>
+              <Image source={p.logo} accessibilityLabel={p.name} style={{ width: Math.min(p.h * p.ratio, 140), height: p.h }} contentFit="contain" />
+            </View>
+          ))}
+        </View>
+      </Card>
     </View>
   );
 }
