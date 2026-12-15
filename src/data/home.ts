@@ -69,10 +69,10 @@ export const news = [
  * Партнёры клуба сезона 2026/27. Логотипы в едином стиле — тёмно-синий монохром.
  * Integra — генеральный партнёр (широкая карточка), остальные — сеткой в две колонки.
  */
-/** Top tier first (shown as large cards), then the rest of the partners. SCAT logo is a placeholder. */
+/** Top tier first (shown as large cards), then the rest of the partners. */
 export const sponsors = [
   { name: 'Integra Construction', role: 'Генеральный спонсор', logo: img.partnerIntegra, h: 46, ratio: 3.316 },
-  { name: 'SCAT Airlines', role: 'Официальный авиаперевозчик', logo: img.partnerScat, h: 30, ratio: 4.866 },
+  { name: 'SCAT Airlines', role: 'Официальный авиаперевозчик', logo: img.partnerScat, h: 40, ratio: 4.935 },
   { name: 'Olimpbet', role: 'Титульный спонсор', logo: img.partnerOlimpbet, h: 36, ratio: 4.821 },
   { name: 'ERG', role: 'Партнёр', logo: img.partnerErg, h: 45, ratio: 1.292 },
   { name: 'Евразия — страхование жизни', role: 'Партнёр', logo: img.partnerEurasia, h: 27, ratio: 3.566 },
