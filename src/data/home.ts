@@ -76,6 +76,7 @@ export const sponsors = [
   { name: 'Olimpbet', role: 'Титульный спонсор', logo: img.partnerOlimpbet, h: 36, ratio: 4.821 },
   { name: 'ERG', role: 'Партнёр', logo: img.partnerErg, h: 45, ratio: 1.292 },
   { name: 'Евразия — страхование жизни', role: 'Партнёр', logo: img.partnerEurasia, h: 27, ratio: 3.566 },
+  { name: 'Евразия — страховая компания', role: 'Партнёр', logo: img.partnerEurasia2, h: 26, ratio: 3.762 },
   { name: 'ALLOFF', role: 'Партнёр', logo: img.partnerAlloff, h: 26, ratio: 4.737 },
   { name: 'Bank RBK', role: 'Партнёр', logo: img.partnerRbk, h: 37, ratio: 1.851 },
   { name: 'Qamalladin', role: 'Партнёр', logo: img.partnerQamalladin, h: 34, ratio: 2.188 },

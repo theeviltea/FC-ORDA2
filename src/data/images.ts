@@ -27,6 +27,7 @@ export const img = {
   partnerScat: require('../../assets/images/partner-scat.png'),
   partnerErg: require('../../assets/images/partner-erg.png'),
   partnerEurasia: require('../../assets/images/partner-eurasia.png'),
+  partnerEurasia2: require('../../assets/images/partner-eurasia2.png'),
   partnerAlloff: require('../../assets/images/partner-alloff.png'),
   partnerOlimpbet: require('../../assets/images/partner-olimpbet.png'),
   partnerRbk: require('../../assets/images/partner-rbk.png'),
